@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust - Travel & Explore</title>
+    <link rel="stylesheet" href="./output.css" />
+</head>
+<body class="bg-black text-white">
+    <!-- Navigation Bar (Flexbox) -->
+    <nav class="sticky top-0 z-50 bg-black border-b border-cyan-500 shadow-lg shadow-cyan-500/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                <h1 class="text-2xl sm:text-3xl font-bold text-cyan-400 tracking-tight animate-pulse">WANDERLUST</h1>
+                    <p class="text-xs text-pink-500 font-medium">TRAVEL & EXPLORATION</p>
+                </div>
+                
+                <!-- Desktop Menu (Flex) -->
+                <div class="hidden md:flex space-x-1 lg:space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm lg:text-base font-medium transition-all duration-300 hover:shadow-lg hover:shadow-cyan-400/50">Home</a>
+                    <a href="#destinations" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm lg:text-base font-medium transition-all duration-300 hover:shadow-lg hover:shadow-cyan-400/50">Destinations</a>
+                    <a href="#gallery" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm lg:text-base font-medium transition-all duration-300 hover:shadow-lg hover:shadow-cyan-400/50">Gallery</a>
+                    <a href="#testimonials" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm lg:text-base font-medium transition-all duration-300 hover:shadow-lg hover:shadow-cyan-400/50">Reviews</a>
+                    <a href="#contact" class="text-gray-300 hover:text-cyan-400 px-3 py-2 text-sm lg:text-base font-medium transition-all duration-300 hover:shadow-lg hover:shadow-cyan-400/50">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 rounded-md text-gray-300 hover:text-cyan-400 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-400/50">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-black py-20 sm:py-32 lg:py-48 overflow-hidden border-b border-cyan-500/20">
+        <video class="absolute inset-0 w-full h-full object-cover z-0" autoplay muted loop>
+            <source src="./4611805-uhd_3840_2160_30fps.mp4" type="video/mp4">
+        </video>
+        
+        <div class="absolute inset-0 opacity-40">
+            <div class="absolute top-0 left-0 w-72 h-72 bg-cyan-500 rounded-full filter blur-3xl animate-float"></div>
+            <div class="absolute bottom-0 right-0 w-72 h-72 bg-pink-500 rounded-full filter blur-3xl animate-float-delayed"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col justify-center items-center text-center">
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent mb-4 sm:mb-6 leading-tight animate-fade-in-down">
+                    Discover Your Next Adventure
+                </h2>
+                <p class="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl">
+                    Explore breathtaking destinations and create unforgettable memories with our curated travel experiences.
+                </p>
+                <button class="bg-gradient-to-r from-cyan-400 to-pink-500 text-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-bold text-base sm:text-lg transform transition-all duration-300 hover:scale-110 hover:shadow-2xl hover:shadow-cyan-500/75 active:scale-95 border-2 border-cyan-300/50 hover:border-cyan-300">
+                    Explore Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section (Flexbox Layout) -->
+    <section id="destinations" class="py-16 sm:py-20 lg:py-28 bg-black border-b border-cyan-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent mb-4">
+                    Popular Destinations
+                </h2>
+                <p class="text-gray-400 text-base sm:text-lg">
+                    Choose from our most sought-after travel destinations
+                </p>
+            </div>
+
+            <!-- Flexbox: Destination Cards -->
+            <div class="flex flex-wrap gap-6 sm:gap-8 justify-center">
+                <!-- Card 1 -->
+                <div class="w-full sm:w-1/2 lg:w-1/3 flex">
+                    <div class="bg-gray-900 rounded-xl overflow-hidden transform transition-all duration-300 hover:shadow-2xl hover:shadow-yellow-400/50 hover:scale-105 w-full border border-yellow-400/50 hover:border-yellow-400 group">
+                        <div class="h-48 sm:h-56 flex items-center justify-center transition-all duration-300" style="background-image: url('./dubai_luxury.jpg'); background-size: cover; background-position: center;">
+                            <div class="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <div class="text-center text-white">
+                                    <p class="text-sm font-semibold opacity-90">Sand Dunes & Luxury</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 sm:p-8">
+                            <h3 class="text-xl sm:text-2xl font-bold text-yellow-400 mb-2">
+                                Dubai, UAE
+                            </h3>
+                            <p class="text-gray-400 mb-4 text-sm sm:text-base">
+                                Experience luxury and desert adventure in the heart of Arabia.
+                            </p>
+                            <button class="w-full bg-gradient-to-r from-yellow-400 to-orange-500 text-black py-2 rounded-lg font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-yellow-400/50 hover:-translate-y-1 active:scale-95">
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="w-full sm:w-1/2 lg:w-1/3 flex">
+                    <div class="bg-gray-900 rounded-xl overflow-hidden transform transition-all duration-300 hover:shadow-2xl hover:shadow-green-400/50 hover:scale-105 w-full border border-green-400/50 hover:border-green-400 group">
+                        <div class="h-48 sm:h-56 flex items-center justify-center transition-all duration-300" style="background-image: url('./bali_beach.jpg'); background-size: cover; background-position: center;">
+                            <div class="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <div class="text-center text-white">
+                                    <p class="text-sm font-semibold opacity-90">Beaches & Culture</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 sm:p-8">
+                            <h3 class="text-xl sm:text-2xl font-bold text-green-400 mb-2">
+                                Bali, Indonesia
+                            </h3>
+                            <p class="text-gray-400 mb-4 text-sm sm:text-base">
+                                Relax on pristine beaches and explore ancient temples.
+                            </p>
+                            <button class="w-full bg-gradient-to-r from-green-400 to-teal-500 text-black py-2 rounded-lg font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-green-400/50 hover:-translate-y-1 active:scale-95">
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="w-full sm:w-1/2 lg:w-1/3 flex">
+                    <div class="bg-gray-900 rounded-xl overflow-hidden transform transition-all duration-300 hover:shadow-2xl hover:shadow-pink-400/50 hover:scale-105 w-full border border-pink-400/50 hover:border-pink-400 group">
+                        <div class="h-48 sm:h-56 flex items-center justify-center transition-all duration-300" style="background-image: url('./paris_romance.jpg'); background-size: cover; background-position: center;">
+                            <div class="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <div class="text-center text-white">
+                                    <p class="text-sm font-semibold opacity-90">Art & Romance</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 sm:p-8">
+                            <h3 class="text-xl sm:text-2xl font-bold text-pink-400 mb-2">
+                                Paris, France
+                            </h3>
+                            <p class="text-gray-400 mb-4 text-sm sm:text-base">
+                                The city of romance and art awaits your exploration.
+                            </p>
+                            <button class="w-full bg-gradient-to-r from-pink-400 to-rose-500 text-black py-2 rounded-lg font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-pink-400/50 hover:-translate-y-1 active:scale-95">
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (CSS Grid) -->
+    <section id="gallery" class="py-16 sm:py-20 lg:py-28 bg-black border-b border-cyan-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent mb-4">
+                    Travel Gallery
+                </h2>
+                <p class="text-gray-400 text-base sm:text-lg">
+                    Stunning moments from our travelers around the world
+                </p>
+            </div>
+
+            <!-- Grid Gallery -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <!-- Gallery Item 1 -->
+                <div class="relative overflow-hidden rounded-lg group h-48 sm:h-56 cursor-pointer border border-cyan-400/30 hover:border-cyan-400 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-400/50 hover:-translate-y-1" style="background-image: url('./peak.jpg'); background-size: cover; background-position: center;">
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+                    <div class="absolute inset-0 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <span class="text-cyan-300 font-semibold text-lg text-center px-4 drop-shadow-lg">Mountain Peaks</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="relative overflow-hidden rounded-lg group h-48 sm:h-56 cursor-pointer border border-cyan-400/30 hover:border-cyan-400 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-400/50 hover:-translate-y-1" style="background-image: url('./coastal.jpg'); background-size: cover; background-position: center;">
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+                    <div class="absolute inset-0 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <span class="text-cyan-300 font-semibold text-lg text-center px-4 drop-shadow-lg">Coastal Beauty</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="relative overflow-hidden rounded-lg group h-48 sm:h-56 cursor-pointer border border-pink-400/30 hover:border-pink-400 transition-all duration-300 hover:shadow-lg hover:shadow-pink-400/50 hover:-translate-y-1" style="background-image: url('./sunset.jpg'); background-size: cover; background-position: center;">
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+                    <div class="absolute inset-0 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <span class="text-pink-300 font-semibold text-lg text-center px-4 drop-shadow-lg">Sunsets</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="relative overflow-hidden rounded-lg group h-48 sm:h-56 cursor-pointer border border-green-400/30 hover:border-green-400 transition-all duration-300 hover:shadow-lg hover:shadow-green-400/50 hover:-translate-y-1" style="background-image: url('./tropical.jpg'); background-size: cover; background-position: center;">
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+                    <div class="absolute inset-0 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <span class="text-green-300 font-semibold text-lg text-center px-4 drop-shadow-lg">Tropical Paradise</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="relative overflow-hidden rounded-lg group h-48 sm:h-56 cursor-pointer border border-yellow-400/30 hover:border-yellow-400 transition-all duration-300 hover:shadow-lg hover:shadow-yellow-400/50 hover:-translate-y-1" style="background-image: url('./desert.jpg'); background-size: cover; background-position: center;">
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+                    <div class="absolute inset-0 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <span class="text-yellow-300 font-semibold text-lg text-center px-4 drop-shadow-lg">Desert Wonders</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="relative overflow-hidden rounded-lg group h-48 sm:h-56 cursor-pointer border border-pink-400/30 hover:border-pink-400 transition-all duration-300 hover:shadow-lg hover:shadow-pink-400/50 hover:-translate-y-1" style="background-image: url('./iconic.jpg'); background-size: cover; background-position: center;">
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+                    <div class="absolute inset-0 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <span class="text-pink-300 font-semibold text-lg text-center px-4 drop-shadow-lg">Iconic Landmarks</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 7 -->
+                <div class="relative overflow-hidden rounded-lg group h-48 sm:h-56 cursor-pointer border border-cyan-400/30 hover:border-cyan-400 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-400/50 hover:-translate-y-1" style="background-image: url('./landmark.jpg'); background-size: cover; background-position: center;">
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+                    <div class="absolute inset-0 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <span class="text-cyan-300 font-semibold text-lg text-center px-4 drop-shadow-lg">Historic Sites</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 8 -->
+                <div class="relative overflow-hidden rounded-lg group h-48 sm:h-56 cursor-pointer border border-pink-400/30 hover:border-pink-400 transition-all duration-300 hover:shadow-lg hover:shadow-pink-400/50 hover:-translate-y-1" style="background-image: url('./natural.jpg'); background-size: cover; background-position: center;">
+                    <div class="absolute inset-0 bg-black opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+                    <div class="absolute inset-0 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <span class="text-pink-300 font-semibold text-lg text-center px-4 drop-shadow-lg">Natural Wonders</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Features Section (Flexbox) -->
+    <section class="py-16 sm:py-20 lg:py-28 bg-gradient-to-b from-black via-gray-900/50 to-black border-b border-cyan-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent mb-4">
+                    Why Choose Us
+                </h2>
+                <p class="text-gray-400 text-base sm:text-lg">
+                    Premium travel experiences tailored just for you
+                </p>
+            </div>
+
+            <!-- Flexbox: Service Cards -->
+            <div class="flex flex-wrap gap-6 sm:gap-8 justify-center">
+                <!-- Service 1 -->
+                <div class="w-full sm:w-1/2 lg:w-1/3 flex">
+                    <div class="bg-gray-900 rounded-xl shadow-lg shadow-cyan-500/20 p-6 sm:p-8 text-center transform transition-all duration-300 hover:shadow-xl hover:shadow-cyan-500/50 hover:-translate-y-2 w-full border-l-4 border-cyan-400 hover:bg-gradient-to-br hover:from-gray-800 hover:to-gray-900">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-cyan-400/20 rounded-full flex items-center justify-center border border-cyan-400">
+                            <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-cyan-400 mb-3">
+                            Competitive Pricing
+                        </h3>
+                        <p class="text-gray-400 text-sm sm:text-base">
+                            Exclusive deals and discounts on all travel packages worldwide.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="w-full sm:w-1/2 lg:w-1/3 flex">
+                    <div class="bg-gray-900 rounded-xl shadow-lg shadow-green-500/20 p-6 sm:p-8 text-center transform transition-all duration-300 hover:shadow-xl hover:shadow-green-500/50 hover:-translate-y-2 w-full border-l-4 border-green-400 hover:bg-gradient-to-br hover:from-gray-800 hover:to-gray-900">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-green-400/20 rounded-full flex items-center justify-center border border-green-400">
+                            <svg class="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-green-400 mb-3">
+                            24/7 Support
+                        </h3>
+                        <p class="text-gray-400 text-sm sm:text-base">
+                            Round-the-clock customer support for all your travel needs.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="w-full sm:w-1/2 lg:w-1/3 flex">
+                    <div class="bg-gray-900 rounded-xl shadow-lg shadow-pink-500/20 p-6 sm:p-8 text-center transform transition-all duration-300 hover:shadow-xl hover:shadow-pink-500/50 hover:-translate-y-2 w-full border-l-4 border-pink-400 hover:bg-gradient-to-br hover:from-gray-800 hover:to-gray-900">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-pink-400/20 rounded-full flex items-center justify-center border border-pink-400">
+                            <svg class="w-8 h-8 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-pink-400 mb-3">
+                            Expert Guides
+                        </h3>
+                        <p class="text-gray-400 text-sm sm:text-base">
+                            Local experts to guide you through unforgettable experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 sm:py-20 lg:py-28 bg-black border-b border-cyan-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent mb-4">
+                    Traveler Reviews
+                </h2>
+                <p class="text-gray-400 text-base sm:text-lg">
+                    Hear from our happy customers
+                </p>
+            </div>
+
+            <!-- Flexbox: Testimonial Cards -->
+            <div class="flex flex-wrap gap-6 sm:gap-8 justify-center">
+                <!-- Testimonial 1 -->
+                <div class="w-full sm:w-1/2 lg:w-1/3 flex">
+                    <div class="bg-gray-900 rounded-xl p-6 sm:p-8 shadow-lg shadow-yellow-500/20 transform transition-all duration-300 hover:shadow-xl hover:shadow-yellow-500/50 hover:bg-gray-800 hover:-translate-y-2 w-full border-l-4 border-yellow-400 hover:border-yellow-300">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-400 text-lg">★★★★★</div>
+                        </div>
+                        <p class="text-gray-300 mb-4 text-sm sm:text-base italic">
+                            "An absolutely fantastic trip! The team made everything so easy and memorable."
+                        </p>
+                        <div class="font-semibold text-yellow-400">
+                            Sarah Johnson
+                        </div>
+                        <div class="text-gray-500 text-sm">
+                            Dubai Trip, 2025
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="w-full sm:w-1/2 lg:w-1/3 flex">
+                    <div class="bg-gray-900 rounded-xl p-6 sm:p-8 shadow-lg shadow-green-500/20 transform transition-all duration-300 hover:shadow-xl hover:shadow-green-500/50 hover:bg-gray-800 hover:-translate-y-2 w-full border-l-4 border-green-400 hover:border-green-300">
+                        <div class="flex items-center mb-4">
+                            <div class="text-green-400 text-lg">★★★★★</div>
+                        </div>
+                        <p class="text-gray-300 mb-4 text-sm sm:text-base italic">
+                            "Best travel company ever! Highly recommended for anyone planning a vacation."
+                        </p>
+                        <div class="font-semibold text-green-400">
+                            Michael Chen
+                        </div>
+                        <div class="text-gray-500 text-sm">
+                            Bali Trip, 2025
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="w-full sm:w-1/2 lg:w-1/3 flex">
+                    <div class="bg-gray-900 rounded-xl p-6 sm:p-8 shadow-lg shadow-pink-500/20 transform transition-all duration-300 hover:shadow-xl hover:shadow-pink-500/50 hover:bg-gray-800 hover:-translate-y-2 w-full border-l-4 border-pink-400 hover:border-pink-300">
+                        <div class="flex items-center mb-4">
+                            <div class="text-pink-400 text-lg">★★★★★</div>
+                        </div>
+                        <p class="text-gray-300 mb-4 text-sm sm:text-base italic">
+                            "Exceptional service and wonderful destinations. Can't wait to book again!"
+                        </p>
+                        <div class="font-semibold text-pink-400">
+                            Emma Wilson
+                        </div>
+                        <div class="text-gray-500 text-sm">
+                            Paris Trip, 2025
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 sm:py-20 lg:py-24 bg-black border-y-2 border-cyan-500/50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent mb-4">
+                    Subscribe for Travel Deals
+                </h2>
+                <p class="text-gray-400 mb-8 text-base sm:text-lg">
+                    Get exclusive offers and travel tips delivered to your inbox.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
+                    <input 
+                        type="email" 
+                        placeholder="Enter your email" 
+                        class="flex-1 px-4 sm:px-6 py-3 sm:py-4 rounded-lg bg-gray-900 text-white placeholder-gray-600 border border-cyan-400/50 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-cyan-400 transition-all duration-300 hover:border-cyan-400/70"
+                    >
+                    <button class="bg-gradient-to-r from-cyan-400 to-pink-500 text-black px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-bold transform transition-all duration-300 hover:scale-110 hover:shadow-lg hover:shadow-cyan-500/75 active:scale-95 border-2 border-cyan-300/50 hover:border-cyan-300">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer/Contact Section -->
+    <section id="contact" class="py-16 sm:py-20 lg:py-24 bg-black border-t border-cyan-500/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 mb-12">
+                <!-- About -->
+                <div>
+                    <h3 class="text-xl sm:text-2xl font-bold mb-4 bg-gradient-to-r from-cyan-400 to-pink-500 bg-clip-text text-transparent">
+                        WANDERLUST
+                    </h3>
+                    <p class="text-gray-400 text-sm sm:text-base">
+                        Your trusted travel companion for unforgettable adventures around the world.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-cyan-400">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-cyan-400 transition-colors duration-300">Home</a></li>
+                        <li><a href="#destinations" class="hover:text-pink-400 transition-colors duration-300">Destinations</a></li>
+                        <li><a href="#gallery" class="hover:text-green-400 transition-colors duration-300">Gallery</a></li>
+                        <li><a href="#contact" class="hover:text-yellow-400 transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-pink-400">Contact</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm sm:text-base">
+                        <li class="flex items-center gap-2"><span class="font-semibold text-cyan-400">Email:</span> janus.ria.teixeira.com</li>
+                        <li class="flex items-center gap-2"><span class="font-semibold text-pink-400">Phone:</span> +91 9876543210</li>
+                        <li class="flex items-center gap-2"><span class="font-semibold text-green-400">Office:</span> Velsao-Pale </li>
+                    </ul>
+                </div>
+
+                <!-- Social Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-yellow-400">Follow Us</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="inline-block w-10 h-10 bg-cyan-400/20 border-2 border-cyan-400 rounded-full flex items-center justify-center transform transition-all duration-300 hover:scale-125 hover:shadow-lg hover:shadow-cyan-400/75 hover:bg-cyan-400/40">
+                            <svg class="w-5 h-5 fill-cyan-400" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="inline-block w-10 h-10 bg-green-400/20 border-2 border-green-400 rounded-full flex items-center justify-center transform transition-all duration-300 hover:scale-125 hover:shadow-lg hover:shadow-green-400/75 hover:bg-green-400/40">
+                            <svg class="w-5 h-5 fill-green-400" viewBox="0 0 24 24"><path d="M12.003 5.545a6.458 6.458 0 1 0 0 12.916 6.458 6.458 0 0 0 0-12.916zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.5-11a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM3 2.804A1.802 1.802 0 0 1 4.806 1h14.388A1.806 1.806 0 0 1 21 2.804v14.392A1.806 1.806 0 0 1 19.194 19H4.806A1.806 1.806 0 0 1 3 17.196V2.804z"/></svg>
+                        </a>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="border-t border-cyan-500/50 pt-8 text-center text-gray-500">
+                <p class="text-sm sm:text-base">
+                    &copy; 2026 Wanderlust Travel. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
